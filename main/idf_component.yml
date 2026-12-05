@@ -1,0 +1,9 @@
+dependencies:
+  idf:
+    version: ">=5.0.0,<6.0.0"
+
+  espressif/onewire_bus:
+    version: "^1.0.4"
+
+  espressif/ds18b20:
+    version: "^0.2.0"

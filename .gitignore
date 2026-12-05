@@ -1,0 +1,19 @@
+# ESP-IDF build output
+build/
+
+# Managed dependencies
+managed_components/
+
+# Generated dependency lock
+
+# Generated ESP-IDF configuration
+sdkconfig.old
+sdkconfig.bak
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
